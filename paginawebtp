@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!--Titulos de la pestaña-->
+    <title>¿Por què la Ropa es la mejor indumentaria del mundo? </title>
+</head>
+
+<body>
+    <!--Titulos y subtitulos -->
+    <h1> ¿Por què la Ropa es la mejor indumentaria del mundo?</h1>
+    <h2> Ropa </h2>
+    <h3> Ropa </h3>
+    <h4> Ropa </h4>
+    <h5> Ropa</h5>
+    <h6> Ropa</h6>
+
+    <!--parrafo -->
+    <p>La ropa es mucho más que una prenda: es una experiencia que combina tradición, estilo y momentos compartidos. Su textura suave y su increíble versatilidad la convierten en el elemento favorito de miles de personas alrededor del mundo. Ya sea de lana, algodón o lino, la ropa siempre logra conquistar el gusto y reunir a amigos y familias en cualquier ocasión. Por eso, para muchos, es simplemente la mejor indumentaria del mundo.</p>
+    <>
+
+
+    <!--imagen(La imagen la guardè en la carpeta base) -->
+    <!--alt(le describe a google, de que trata la img) -->
+    <!-- title(añade info adicional sobre el elemento, cuando pasamos por encima con el cursor) -->
+    <img src="ropa.avif" alt="Prendas de ropa en la mesa" title="Ver prenda">
+    
+    <!--Lista Ordenada -->
+    <h3> Motivos:</h3>
+    <ol>
+    <li>La teje la abuela</li>
+    <li>Francia</li>
+    <li>Estilo de invierno</li>
+    <li>Motivos de costura</li>
+    <li>Calidad de la tela</li>
+    </ol>
+
+    <!--Lista Desordenada -->
+    <h3> Tipos de prendas:</h3>
+    <ul>
+    <li>Jersey de Lana</li>
+    <li>Pantalones de Semilla</li>
+    <li>Tipos de Lana</li>
+    <li>Pantalones de Francia</li>
+    </ul>
+
+    <!--comentario de còdigo-->
+        <!-- figcaption: elemento se utiliza para describir el contenido multimedia encapsulado dentro del <figure> -->
+        <!-- section: define elementos en un documento, como capítulos, encabezados-->
+        <!-- article :contiene contenido que tiene sentido por sí mismo, como artículos, blogs y comentarios-->
+        <!-- aside: elemento se utiliza para marcar información adicional que complementa otro elemento, pero que no es necesaria para comprender el contenido principal.-->
+
+
+<!--Atributos(enlaces) -->
+<h3> Diseñadores y su tendencia</h3>
+    <!--Enlaces externos(a otras URLs)-->
+<a href="https://tn.com.ar/cocina/2024/01/28/noquis-caseros-del-29-la-receta-de-dona-petrona-rapida-y-facil/?gad_source=1&gad_campaignid=21026667351&gbraid=0AAAAADLqQANVqcSV1-mt_ehYctzE6wBh7&gclid=CjwKCAjw6MPRBhBTEiwAd-7Mr_JQTeDSBRtKlBf1g4_PVAWhX9vB4xEiVjvVDiosepLvritNInYU2BoCaNEQAvD_BwE"> La tradicional</a>
+
+
+<!--Enlaces internos(entre las pags de la misma web)-->
+<h5> Màs info en:</h5>
+<a href= "Enlaces.html">Sobre Mi</a><br>
+<a href= "Enlaces 2 .html">Otros autores de Ropa</a><br>
+<a href= "Enlaces 3 .html">Ropa en otras partes del mundo</a><br>
+</body>
+</html>
